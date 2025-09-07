@@ -1,0 +1,430 @@
+[
+  {
+    "model": "auth.user",
+    "pk": 1,
+    "fields": {
+      "username": "admin",
+      "first_name": "Admin",
+      "last_name": "System",
+      "email": "admin@rhsystem.com",
+      "is_staff": true,
+      "is_active": true,
+      "is_superuser": true,
+      "password": "pbkdf2_sha256$600000$dummy$dummy"
+    }
+  },
+  {
+    "model": "auth.user",
+    "pk": 2,
+    "fields": {
+      "username": "manager",
+      "first_name": "Manager",
+      "last_name": "RH",
+      "email": "manager@rhsystem.com",
+      "is_staff": true,
+      "is_active": true,
+      "is_superuser": false,
+      "password": "pbkdf2_sha256$600000$dummy$dummy"
+    }
+  },
+  {
+    "model": "employees.department",
+    "pk": 1,
+    "fields": {
+      "name": "Ressources Humaines",
+      "description": "Gestion du personnel, recrutement, formation et développement des employés",
+      "budget": "500000.00",
+      "is_active": true,
+      "created_at": "2024-01-01T10:00:00Z",
+      "updated_at": "2024-01-01T10:00:00Z"
+    }
+  },
+  {
+    "model": "employees.department",
+    "pk": 2,
+    "fields": {
+      "name": "Informatique",
+      "description": "Développement logiciel, infrastructure IT et support technique",
+      "budget": "800000.00",
+      "is_active": true,
+      "created_at": "2024-01-01T10:00:00Z",
+      "updated_at": "2024-01-01T10:00:00Z"
+    }
+  },
+  {
+    "model": "employees.department",
+    "pk": 3,
+    "fields": {
+      "name": "Marketing",
+      "description": "Stratégie marketing, communication et promotion des produits",
+      "budget": "300000.00",
+      "is_active": true,
+      "created_at": "2024-01-01T10:00:00Z",
+      "updated_at": "2024-01-01T10:00:00Z"
+    }
+  },
+  {
+    "model": "employees.department",
+    "pk": 4,
+    "fields": {
+      "name": "Finance",
+      "description": "Gestion financière, comptabilité et contrôle de gestion",
+      "budget": "400000.00",
+      "is_active": true,
+      "created_at": "2024-01-01T10:00:00Z",
+      "updated_at": "2024-01-01T10:00:00Z"
+    }
+  },
+  {
+    "model": "employees.department",
+    "pk": 5,
+    "fields": {
+      "name": "Ventes",
+      "description": "Équipe commerciale et développement des ventes",
+      "budget": "600000.00",
+      "is_active": true,
+      "created_at": "2024-01-01T10:00:00Z",
+      "updated_at": "2024-01-01T10:00:00Z"
+    }
+  },
+  {
+    "model": "employees.position",
+    "pk": 1,
+    "fields": {
+      "title": "Directeur RH",
+      "description": "Responsable de la stratégie RH et de la gestion des équipes",
+      "department": 1,
+      "min_salary": "70000.00",
+      "max_salary": "90000.00",
+      "is_active": true,
+      "created_at": "2024-01-01T10:00:00Z",
+      "updated_at": "2024-01-01T10:00:00Z"
+    }
+  },
+  {
+    "model": "employees.position",
+    "pk": 2,
+    "fields": {
+      "title": "Chargé de Recrutement",
+      "description": "Gestion des processus de recrutement et sélection des candidats",
+      "department": 1,
+      "min_salary": "35000.00",
+      "max_salary": "45000.00",
+      "is_active": true,
+      "created_at": "2024-01-01T10:00:00Z",
+      "updated_at": "2024-01-01T10:00:00Z"
+    }
+  },
+  {
+    "model": "employees.position",
+    "pk": 3,
+    "fields": {
+      "title": "Développeur Full-Stack",
+      "description": "Développement d'applications web frontend et backend",
+      "department": 2,
+      "min_salary": "45000.00",
+      "max_salary": "65000.00",
+      "is_active": true,
+      "created_at": "2024-01-01T10:00:00Z",
+      "updated_at": "2024-01-01T10:00:00Z"
+    }
+  },
+  {
+    "model": "employees.position",
+    "pk": 4,
+    "fields": {
+      "title": "Chef de Projet IT",
+      "description": "Gestion de projets informatiques et coordination des équipes",
+      "department": 2,
+      "min_salary": "55000.00",
+      "max_salary": "75000.00",
+      "is_active": true,
+      "created_at": "2024-01-01T10:00:00Z",
+      "updated_at": "2024-01-01T10:00:00Z"
+    }
+  },
+  {
+    "model": "employees.position",
+    "pk": 5,
+    "fields": {
+      "title": "Responsable Marketing",
+      "description": "Élaboration et mise en œuvre de la stratégie marketing",
+      "department": 3,
+      "min_salary": "50000.00",
+      "max_salary": "70000.00",
+      "is_active": true,
+      "created_at": "2024-01-01T10:00:00Z",
+      "updated_at": "2024-01-01T10:00:00Z"
+    }
+  },
+  {
+    "model": "employees.position",
+    "pk": 6,
+    "fields": {
+      "title": "Chargé de Communication",
+      "description": "Gestion de la communication interne et externe",
+      "department": 3,
+      "min_salary": "32000.00",
+      "max_salary": "42000.00",
+      "is_active": true,
+      "created_at": "2024-01-01T10:00:00Z",
+      "updated_at": "2024-01-01T10:00:00Z"
+    }
+  },
+  {
+    "model": "employees.position",
+    "pk": 7,
+    "fields": {
+      "title": "Directeur Financier",
+      "description": "Supervision de toutes les activités financières de l'entreprise",
+      "department": 4,
+      "min_salary": "80000.00",
+      "max_salary": "100000.00",
+      "is_active": true,
+      "created_at": "2024-01-01T10:00:00Z",
+      "updated_at": "2024-01-01T10:00:00Z"
+    }
+  },
+  {
+    "model": "employees.position",
+    "pk": 8,
+    "fields": {
+      "title": "Comptable",
+      "description": "Tenue de la comptabilité et préparation des états financiers",
+      "department": 4,
+      "min_salary": "35000.00",
+      "max_salary": "50000.00",
+      "is_active": true,
+      "created_at": "2024-01-01T10:00:00Z",
+      "updated_at": "2024-01-01T10:00:00Z"
+    }
+  },
+  {
+    "model": "employees.position",
+    "pk": 9,
+    "fields": {
+      "title": "Commercial Senior",
+      "description": "Développement du portefeuille clients et négociation",
+      "department": 5,
+      "min_salary": "40000.00",
+      "max_salary": "60000.00",
+      "is_active": true,
+      "created_at": "2024-01-01T10:00:00Z",
+      "updated_at": "2024-01-01T10:00:00Z"
+    }
+  },
+  {
+    "model": "employees.position",
+    "pk": 10,
+    "fields": {
+      "title": "Assistant Commercial",
+      "description": "Support aux équipes commerciales et suivi des commandes",
+      "department": 5,
+      "min_salary": "28000.00",
+      "max_salary": "38000.00",
+      "is_active": true,
+      "created_at": "2024-01-01T10:00:00Z",
+      "updated_at": "2024-01-01T10:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 1,
+    "fields": {
+      "employee_id": "EMP001",
+      "first_name": "Marie",
+      "last_name": "Dubois",
+      "email": "marie.dubois@company.com",
+      "phone": "01 23 45 67 89",
+      "birth_date": "1985-03-15",
+      "hire_date": "2020-01-15",
+      "address": "123 Rue de la Paix, 75001 Paris",
+      "salary": "75000.00",
+      "is_active": true,
+      "department": 1,
+      "position": 1,
+      "created_at": "2024-01-01T10:00:00Z",
+      "updated_at": "2024-01-01T10:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 2,
+    "fields": {
+      "employee_id": "EMP002",
+      "first_name": "Pierre",
+      "last_name": "Martin",
+      "email": "pierre.martin@company.com",
+      "phone": "01 23 45 67 90",
+      "birth_date": "1990-07-22",
+      "hire_date": "2021-03-01",
+      "address": "456 Avenue des Champs, 75008 Paris",
+      "salary": "55000.00",
+      "is_active": true,
+      "department": 2,
+      "position": 3,
+      "created_at": "2024-01-01T10:00:00Z",
+      "updated_at": "2024-01-01T10:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 3,
+    "fields": {
+      "employee_id": "EMP003",
+      "first_name": "Sophie",
+      "last_name": "Bernard",
+      "email": "sophie.bernard@company.com",
+      "phone": "01 23 45 67 91",
+      "birth_date": "1988-11-08",
+      "hire_date": "2019-09-15",
+      "address": "789 Boulevard Saint-Germain, 75006 Paris",
+      "salary": "60000.00",
+      "is_active": true,
+      "department": 3,
+      "position": 5,
+      "created_at": "2024-01-01T10:00:00Z",
+      "updated_at": "2024-01-01T10:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 4,
+    "fields": {
+      "employee_id": "EMP004",
+      "first_name": "Jean",
+      "last_name": "Dupont",
+      "email": "jean.dupont@company.com",
+      "phone": "01 23 45 67 92",
+      "birth_date": "1982-05-12",
+      "hire_date": "2018-06-01",
+      "address": "321 Rue de Rivoli, 75001 Paris",
+      "salary": "85000.00",
+      "is_active": true,
+      "department": 4,
+      "position": 7,
+      "created_at": "2024-01-01T10:00:00Z",
+      "updated_at": "2024-01-01T10:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 5,
+    "fields": {
+      "employee_id": "EMP005",
+      "first_name": "Amélie",
+      "last_name": "Leroy",
+      "email": "amelie.leroy@company.com",
+      "phone": "01 23 45 67 93",
+      "birth_date": "1992-09-30",
+      "hire_date": "2022-02-14",
+      "address": "654 Avenue Montaigne, 75008 Paris",
+      "salary": "45000.00",
+      "is_active": true,
+      "department": 5,
+      "position": 9,
+      "created_at": "2024-01-01T10:00:00Z",
+      "updated_at": "2024-01-01T10:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 6,
+    "fields": {
+      "employee_id": "EMP006",
+      "first_name": "Thomas",
+      "last_name": "Moreau",
+      "email": "thomas.moreau@company.com",
+      "phone": "01 23 45 67 94",
+      "birth_date": "1987-12-03",
+      "hire_date": "2020-11-20",
+      "address": "987 Rue du Faubourg, 75011 Paris",
+      "salary": "65000.00",
+      "is_active": true,
+      "department": 2,
+      "position": 4,
+      "created_at": "2024-01-01T10:00:00Z",
+      "updated_at": "2024-01-01T10:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 7,
+    "fields": {
+      "employee_id": "EMP007",
+      "first_name": "Camille",
+      "last_name": "Petit",
+      "email": "camille.petit@company.com",
+      "phone": "01 23 45 67 95",
+      "birth_date": "1994-04-18",
+      "hire_date": "2023-01-10",
+      "address": "147 Boulevard Voltaire, 75011 Paris",
+      "salary": "38000.00",
+      "is_active": true,
+      "department": 1,
+      "position": 2,
+      "created_at": "2024-01-01T10:00:00Z",
+      "updated_at": "2024-01-01T10:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 8,
+    "fields": {
+      "employee_id": "EMP008",
+      "first_name": "Lucas",
+      "last_name": "Roux",
+      "email": "lucas.roux@company.com",
+      "phone": "01 23 45 67 96",
+      "birth_date": "1989-08-25",
+      "hire_date": "2021-07-05",
+      "address": "258 Rue de la République, 75003 Paris",
+      "salary": "42000.00",
+      "is_active": true,
+      "department": 4,
+      "position": 8,
+      "created_at": "2024-01-01T10:00:00Z",
+      "updated_at": "2024-01-01T10:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 9,
+    "fields": {
+      "employee_id": "EMP009",
+      "first_name": "Emma",
+      "last_name": "Garnier",
+      "email": "emma.garnier@company.com",
+      "phone": "01 23 45 67 97",
+      "birth_date": "1991-01-14",
+      "hire_date": "2022-05-16",
+      "address": "369 Avenue de la Grande Armée, 75016 Paris",
+      "salary": "36000.00",
+      "is_active": true,
+      "department": 3,
+      "position": 6,
+      "created_at": "2024-01-01T10:00:00Z",
+      "updated_at": "2024-01-01T10:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 10,
+    "fields": {
+      "employee_id": "EMP010",
+      "first_name": "Maxime",
+      "last_name": "Blanc",
+      "email": "maxime.blanc@company.com",
+      "phone": "01 23 45 67 98",
+      "birth_date": "1993-06-07",
+      "hire_date": "2023-03-20",
+      "address": "741 Rue de Belleville, 75020 Paris",
+      "salary": "32000.00",
+      "is_active": true,
+      "department": 5,
+      "position": 10,
+      "created_at": "2024-01-01T10:00:00Z",
+      "updated_at": "2024-01-01T10:00:00Z"
+    }
+  }
+]
